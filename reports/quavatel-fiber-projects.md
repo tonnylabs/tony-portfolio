@@ -2,12 +2,12 @@
 
 ## Industrial attachment context
 
-**Organization:** Quavatel  
+**Organization:** Quavatel Limited  
 **Department:** Network Operations Center (NOC)  
 **Period:** 01 May – 31 July 2026  
 **Duration:** 12 weeks
 
-This report summarizes the fiber and telecommunications project scope documented in the Quavatel recommendation letter. It intentionally uses non-numerical descriptions because the letter did not provide counts, restoration times, splice totals, or uptime figures.
+This report summarizes the fiber and telecommunications project scope documented in the Quavatel Limited recommendation letter. It intentionally uses non-numerical descriptions because the letter did not provide counts, restoration times, splice totals, or uptime figures.
 
 ## 1. Fiber-to-the-Home (FTTH) deployment support
 
@@ -33,4 +33,4 @@ The attachment also included practical exposure to real-time network monitoring,
 
 ## Evidence and scope note
 
-The project descriptions above are based on the attached Quavatel recommendation letter and the portfolio owner’s supplied context. No numerical performance metrics are claimed. Recommendation letter: available on request.
+The project descriptions above are based on the attached Quavatel Limited recommendation letter and the portfolio owner’s supplied context. No numerical performance metrics are claimed. Recommendation letter: available on request.
